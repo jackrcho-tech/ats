@@ -1,0 +1,16 @@
+test_config,oru_config,sa_config,5gnr_config
+EVM_26.5G,oru_2.5G,sa_26.5G,EVM
+CHP_26.5G,oru_2.5G,sa_26.5G,CHP
+OBW_26.5G,oru_2.5G,sa_26.5G,OBW
+SEM_26.5G,oru_2.5G,sa_26.5G,SEM
+ACP_26.5G,oru_2.5G,sa_26.5G,ACP
+EVM_27.5G,oru_3.5G,sa_27.5G,EVM
+CHP_27.5G,oru_3.5G,sa_27.5G,CHP
+OBW_27.5G,oru_3.5G,sa_27.5G,OBW
+SEM_27.5G,oru_3.5G,sa_27.5G,SEM
+ACP_27.5G,oru_3.5G,sa_27.5G,ACP
+EVM_28.5G,oru_4.5G,sa_28.5G,EVM
+CHP_28.5G,oru_4.5G,sa_28.5G,CHP
+OBW_28.5G,oru_4.5G,sa_28.5G,OBW
+SEM_28.5G,oru_4.5G,sa_28.5G,SEM
+ACP_28.5G,oru_4.5G,sa_28.5G,ACP

@@ -1,0 +1,6 @@
+from logic.ats_sequencer_udc_performance import ats_sequencer_udc_performance
+from config.ats_config_udc_performance import ats_config_udc_performance
+
+the_config = ats_config_udc_performance()
+the_sequencer = ats_sequencer_udc_performance(the_config)
+the_sequencer.run()

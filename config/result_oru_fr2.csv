@@ -1,0 +1,73 @@
+test_item,TS 38.141-1,high_limit,low_limit,value,unit,result
+EVM_26.5G: EVM (RMS),6.5,1,1,3.181326389,%,FAIL
+EVM_26.5G: Frequency Error (RMS),6.5.2,30,30,-517.8499756,%,FAIL
+CHP_26.5G: Channel Power,6.2,-10,-12,-28.8887825,dBm,FAIL
+OBW_26.5G: Occupied Bandwidth,6.6.2,-10,-12,96463272.12,MHz,FAIL
+SEM_26.5G: absolute peak power negative offset A,6.6.4.5.5,-70,-80,-86.53407288,dBm,FAIL
+SEM_26.5G: minimum margin from limit line negative offset A,6.6.4.5.5,-70,-80,-74.44478607,dBm,PASS
+SEM_26.5G: absolute peak power positive offset A,6.6.4.5.5,-70,-80,-87.29358673,dBm,FAIL
+SEM_26.5G: minimum margin from limit line positive offset A,6.6.4.5.5,-70,-80,-74.82929993,dBm,PASS
+SEM_26.5G: absolute peak power negative offset B,6.6.4.5.5,-70,-80,-85.07657623,dBm,FAIL
+SEM_26.5G: minimum margin from limit line negative offset B,6.6.4.5.5,-70,-80,-72.57657623,dBm,PASS
+SEM_26.5G: absolute peak power positive offset B,6.6.4.5.5,-70,-80,-85.74970245,dBm,FAIL
+SEM_26.5G: minimum margin from limit line positive offset B,6.6.4.5.5,-70,-80,-73.24970245,dBm,PASS
+SEM_26.5G: absolute peak power negative offset C,6.6.4.5.5,-70,-80,-74.4413147,dBm,PASS
+SEM_26.5G: minimum margin from limit line negative offset C,6.6.4.5.5,-70,-80,-59.4413147,dBm,FAIL
+SEM_26.5G: absolute peak power positive offset C,6.6.4.5.5,-70,-80,-75.49642944,dBm,PASS
+SEM_26.5G: minimum margin from limit line positive offset C,6.6.4.5.5,-70,-80,-60.49642944,dBm,FAIL
+SEM_26.5G: absolute peak power negative offset D,6.6.4.5.5,-70,-80,-77.55303955,dBm,PASS
+SEM_26.5G: minimum margin from limit line negative offset D,6.6.4.5.5,-70,-80,-62.55303955,dBm,FAIL
+SEM_26.5G: absolute peak power positive offset D,6.6.4.5.5,-70,-80,-77.42051697,dBm,PASS
+SEM_26.5G: minimum margin from limit line positive offset D,6.6.4.5.5,-70,-80,-62.42051697,dBm,FAIL
+ACP_26.5G: Lower ACP A,6.6.3,-30,-40,-31.42605146,dB,PASS
+ACP_26.5G: Upper ACP A,6.6.3,-30,-40,-31.46017747,dBc,PASS
+ACP_26.5G: Lower ACP B,6.6.3,-30,-40,-32.62927755,dBc,PASS
+ACP_26.5G: Upper ACP B,6.6.3,-30,-40,-32.2925138,dBc,PASS
+EVM_27.5G: EVM (RMS),6.5,1,1,3.232638359,%,FAIL
+EVM_27.5G: Frequency Error (RMS),6.5.2,30,30,-516.0719604,%,FAIL
+CHP_27.5G: Channel Power,6.2,-10,-12,-29.65781784,dBm,FAIL
+OBW_27.5G: Occupied Bandwidth,6.6.2,-10,-12,96338110.78,MHz,FAIL
+SEM_27.5G: absolute peak power negative offset A,6.6.4.5.5,-70,-80,-87.47488403,dBm,FAIL
+SEM_27.5G: minimum margin from limit line negative offset A,6.6.4.5.5,-70,-80,-74.97488403,dBm,PASS
+SEM_27.5G: absolute peak power positive offset A,6.6.4.5.5,-70,-80,-87.38372803,dBm,FAIL
+SEM_27.5G: minimum margin from limit line positive offset A,6.6.4.5.5,-70,-80,-75.15158844,dBm,PASS
+SEM_27.5G: absolute peak power negative offset B,6.6.4.5.5,-70,-80,-86.25184631,dBm,FAIL
+SEM_27.5G: minimum margin from limit line negative offset B,6.6.4.5.5,-70,-80,-73.75184631,dBm,PASS
+SEM_27.5G: absolute peak power positive offset B,6.6.4.5.5,-70,-80,-86.40175629,dBm,FAIL
+SEM_27.5G: minimum margin from limit line positive offset B,6.6.4.5.5,-70,-80,-73.90175629,dBm,PASS
+SEM_27.5G: absolute peak power negative offset C,6.6.4.5.5,-70,-80,-76.41514587,dBm,PASS
+SEM_27.5G: minimum margin from limit line negative offset C,6.6.4.5.5,-70,-80,-61.41514587,dBm,FAIL
+SEM_27.5G: absolute peak power positive offset C,6.6.4.5.5,-70,-80,-75.73908997,dBm,PASS
+SEM_27.5G: minimum margin from limit line positive offset C,6.6.4.5.5,-70,-80,-60.73908997,dBm,FAIL
+SEM_27.5G: absolute peak power negative offset D,6.6.4.5.5,-70,-80,-76.70760345,dBm,PASS
+SEM_27.5G: minimum margin from limit line negative offset D,6.6.4.5.5,-70,-80,-61.70760345,dBm,FAIL
+SEM_27.5G: absolute peak power positive offset D,6.6.4.5.5,-70,-80,-77.73638153,dBm,PASS
+SEM_27.5G: minimum margin from limit line positive offset D,6.6.4.5.5,-70,-80,-62.73638153,dBm,FAIL
+ACP_27.5G: Lower ACP A,6.6.3,-30,-40,-30.24250692,dB,PASS
+ACP_27.5G: Upper ACP A,6.6.3,-30,-40,-30.86114983,dBc,PASS
+ACP_27.5G: Lower ACP B,6.6.3,-30,-40,-31.07284437,dBc,PASS
+ACP_27.5G: Upper ACP B,6.6.3,-30,-40,-30.990881,dBc,PASS
+EVM_28.5G: EVM (RMS),6.5,1,1,3.813703775,%,FAIL
+EVM_28.5G: Frequency Error (RMS),6.5.2,30,30,-511.3404541,%,FAIL
+CHP_28.5G: Channel Power,6.2,-10,-12,-31.32094383,dBm,FAIL
+OBW_28.5G: Occupied Bandwidth,6.6.2,-10,-12,96330591.8,MHz,FAIL
+SEM_28.5G: absolute peak power negative offset A,6.6.4.5.5,-70,-80,-87.87043762,dBm,FAIL
+SEM_28.5G: minimum margin from limit line negative offset A,6.6.4.5.5,-70,-80,-75.37043762,dBm,PASS
+SEM_28.5G: absolute peak power positive offset A,6.6.4.5.5,-70,-80,-87.8657074,dBm,FAIL
+SEM_28.5G: minimum margin from limit line positive offset A,6.6.4.5.5,-70,-80,-75.7407074,dBm,PASS
+SEM_28.5G: absolute peak power negative offset B,6.6.4.5.5,-70,-80,-86.3167572,dBm,FAIL
+SEM_28.5G: minimum margin from limit line negative offset B,6.6.4.5.5,-70,-80,-73.8167572,dBm,PASS
+SEM_28.5G: absolute peak power positive offset B,6.6.4.5.5,-70,-80,-86.4431076,dBm,FAIL
+SEM_28.5G: minimum margin from limit line positive offset B,6.6.4.5.5,-70,-80,-73.9431076,dBm,PASS
+SEM_28.5G: absolute peak power negative offset C,6.6.4.5.5,-70,-80,-76.00785065,dBm,PASS
+SEM_28.5G: minimum margin from limit line negative offset C,6.6.4.5.5,-70,-80,-61.00785065,dBm,FAIL
+SEM_28.5G: absolute peak power positive offset C,6.6.4.5.5,-70,-80,-77.15846252,dBm,PASS
+SEM_28.5G: minimum margin from limit line positive offset C,6.6.4.5.5,-70,-80,-62.15846252,dBm,FAIL
+SEM_28.5G: absolute peak power negative offset D,6.6.4.5.5,-70,-80,-77.52939606,dBm,PASS
+SEM_28.5G: minimum margin from limit line negative offset D,6.6.4.5.5,-70,-80,-62.52939606,dBm,FAIL
+SEM_28.5G: absolute peak power positive offset D,6.6.4.5.5,-70,-80,-77.62258911,dBm,PASS
+SEM_28.5G: minimum margin from limit line positive offset D,6.6.4.5.5,-70,-80,-62.62258911,dBm,FAIL
+ACP_28.5G: Lower ACP A,6.6.3,-30,-40,-28.96846946,dB,FAIL
+ACP_28.5G: Upper ACP A,6.6.3,-30,-40,-29.31534541,dBc,FAIL
+ACP_28.5G: Lower ACP B,6.6.3,-30,-40,-30.0103633,dBc,PASS
+ACP_28.5G: Upper ACP B,6.6.3,-30,-40,-29.31192456,dBc,FAIL

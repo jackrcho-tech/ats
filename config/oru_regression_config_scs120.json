@@ -1,0 +1,191 @@
+{
+    "sw":{
+        "log_enabled": "true",
+        "loop": 1
+    },
+    "oru": {
+        "power_switch": {
+            "ip": "192.168.17.87",
+            "user": "admin",
+            "password": "admin",
+            "target": "1"
+        },
+        "enviromnet_files_path": "/mnt/sd-mmcblk0p1/ats_scs120",
+        "system_setup_enabled": "false",
+        "system_setup_enabled_minor": "true",
+        "rpu0_cufw": "rpu0_cufw_main84.elf",
+        "prompt": "root@Aethertek-20241108-2-gsa-2s:~#",
+        "mb_message_enabled": "true",
+        "xml_path": "/etc/ru-controller/",
+        "serial_port_name": "/dev/ttyUSB8",
+        "serial_port_baudrate": 115200,
+        "serial_port_read_timeout": 0.1,
+        "ssh_host": "192.168.17.81",
+        "ssh_user": "root",
+        "ssh_password": "root",
+        "conf_xml": {
+            ".//hmc7044/enabled": "false",
+            ".//ad9988/enabled": "false",
+            ".//cufw/enabled": "true"
+        },
+        "fw_dump_finished_term": "Dump finish!",
+        "fw_terminated_term": "RU Controller is terminated !",
+        "general_cufw_xml":
+        {
+            ".//firmware/enabled": "true",
+            ".//eaxc-id-value": "1",
+            ".//board-version": "0",
+            ".//cmpr-dl-bit-length": "9",
+            ".//cmpr-ul-bit-length": "9",
+            ".//gps-en": "false",
+            ".//gps-clkout": "false",
+            ".//nco-freq-in-khz": "3800000",
+            ".//nco-gain-x-100": "30",
+            ".//adi-jesd-in-en": "true"
+        }
+    },
+    "due": {
+        "system_setup_enabled": "false",
+        "ru_mac": "00:11:22:33:44:57"
+    },
+    "testing_items": [
+        {
+            "title": "DL case2d in BF9 for FIQH regression scs120",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots_wi_scaler_Modified.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 60,
+            "retry": 5,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1",
+                ".//test-start-symb": "0",
+                ".//test-symb-num": "1120",
+                ".//test-replay-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin"
+            },
+            "sha": "f89ca2d62278591b118f0f8cc8e9a5afcb809361"
+        },
+        {
+            "title": "DL case2d in BF9 for FIQH regression 2nd stream scs120",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots_wi_scaler_Modified.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 60,
+            "retry": 5,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1",
+                ".//test-start-symb": "0",
+                ".//test-symb-num": "1120",
+                ".//test-replay-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin"
+            },
+            "sha": "f89ca2d62278591b118f0f8cc8e9a5afcb809361"
+        },
+        {
+            "title": "DL case2d in BF9 for FFTS regression scs120",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots_wi_scaler_Modified.pcap",
+            "fw_ready_term": "enabled - DL_FFTS",
+            "dump_timeout": 150,
+            "retry": 5,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "14",
+                ".//test-start-symb": "0",
+                ".//test-symb-num": "1120",
+                ".//test-replay-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin"
+            },
+            "sha": "78a29aede14037952b3a92caae5496a37f90291f"
+        },
+        {
+            "title": "DL case2d in BF9 for FFTS regression 2nd stream scs120",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots_wi_scaler_Modified.pcap",
+            "fw_ready_term": "enabled - DL_FFTS",
+            "dump_timeout": 150,
+            "retry": 5,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "14",
+                ".//test-start-symb": "0",
+                ".//test-symb-num": "1120",
+                ".//test-replay-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin"
+            },
+            "sha": "78a29aede14037952b3a92caae5496a37f90291f"
+        },
+        {
+            "title": "DL case2d in BF9 for TIQH regression scs120",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_BF9bits_static_80slots_wi_scaler_Modified.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 60,
+            "retry": 5,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3",
+                ".//test-start-symb": "0",
+                ".//test-symb-num": "1120",
+                ".//test-replay-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin"
+            },
+            "sha": "4d316ee3570d22dce83bb3f88667adabfabefc34"
+        },
+        {
+            "title": "DL case2d in BF9 for TIQH regression 2nd stream scs120",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\scs120_case2d\\case2d_FR2_400M_120K_TM31_phaseoff_2ndStream_BF9bits_static_80slots_wi_scaler_Modified.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 60,
+            "retry": 5,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3",
+                ".//test-start-symb": "0",
+                ".//test-symb-num": "1120",
+                ".//test-replay-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin"
+            },
+            "sha": "4d316ee3570d22dce83bb3f88667adabfabefc34"
+        }
+    ]
+}

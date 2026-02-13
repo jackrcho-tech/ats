@@ -1,0 +1,8 @@
+test_config,oru_config,sa_config,5gnr_config
+EVM_PC_2.55G,oru_2.55G,sa_2.55G,PC
+EVM_PC_3G,oru_3G,sa_3G,PC
+EVM_PC_3.5G,oru_3.5G,sa_3.5G,PC
+EVM_PC_4G,oru_4G,sa_4G,PC
+EVM_PC_4.5G,oru_4.5G,sa_4.5G,PC
+EVM_PC_5G,oru_5G,sa_5G,PC
+EVM_PC_5.45G,oru_5.45G,sa_5.45G,PC

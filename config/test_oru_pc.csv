@@ -1,0 +1,8 @@
+test_config,oru_config,sa_config,5gnr_config
+EVM_PC_26.55G,oru_2.55G,sa_26.55G,PC
+EVM_PC_27G,oru_3G,sa_27G,PC
+EVM_PC_27.5G,oru_3.5G,sa_27.5G,PC
+EVM_PC_28G,oru_4G,sa_28G,PC
+EVM_PC_28.5G,oru_4.5G,sa_28.5G,PC
+EVM_PC_29G,oru_5G,sa_29G,PC
+EVM_PC_29.45G,oru_5.45G,sa_29.45G,PC

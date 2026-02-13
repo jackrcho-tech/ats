@@ -1,0 +1,476 @@
+{
+    "sw":{
+        "log_enabled": "false"
+    },
+    "oru": {
+        "power_switch": {
+            "ip": "192.168.17.87",
+            "user": "admin",
+            "password": "admin",
+            "target": "1"
+        },
+        "enviromnet_files_path": "/mnt/sd-mmcblk0p1/ats",
+        "system_setup_enabled": "false",
+        "mb_message_enabled": "false",
+        "xml_path": "/etc/ru-controller/",
+        "serial_port_name": "/dev/ttyUSB8",
+        "serial_port_baudrate": 115200,
+        "serial_port_read_timeout": 0,
+        "ssh_host": "192.168.17.81",
+        "ssh_user": "root",
+        "ssh_password": "root",
+        "conf_xml": {
+            ".//hmc7044/enabled": "false",
+            ".//ad9988/enabled": "false",
+            ".//cufw/enabled": "true"
+        },
+        "fw_dump_finished_term": "Dump finish!",
+        "fw_terminated_term": "RU Controller is terminated !",
+        "general_cufw_xml":
+        {
+            ".//firmware/enabled": "true",
+            ".//eaxc-id-value": "1",
+            ".//board-version": "0",
+            ".//cmpr-dl-bit-length": "9",
+            ".//cmpr-ul-bit-length": "9",
+            ".//gps-en": "false",
+            ".//gps-clkout": "false",
+            ".//nco-freq-in-khz": "3800000",
+            ".//test-start-symb": "0",
+            ".//test-symb-num": "560",
+            ".//test-replace-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin",
+            ".//nco-gain-x-100": "30",
+            ".//adi-jesd-in-en": "true"
+        }
+    },
+    "due": {
+        "system_setup_enabled": "false",
+        "ru_mac": "00:11:22:33:44:57"
+    },
+    "testing_items": [
+        {
+            "title": "DL case1b for FIQH regression",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 60,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1"
+            },
+            "sha": "e84b3dee8617810666887c314dfc528248d4734f"
+        },
+        {
+            "title": "DL case1b for FIQH regression 2nd stream",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 60,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1"
+            },
+            "sha": "e84b3dee8617810666887c314dfc528248d4734f"
+        },
+        {
+            "title": "DL case1b for TIQH regression",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3"
+            },
+            "sha": "32be3e732ac9036660f58d3be03d64c28042684c"
+        },
+        {
+            "title": "DL case1b for TIQH regression 2nd stream",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3"
+            },
+            "sha": "32be3e732ac9036660f58d3be03d64c28042684c"
+        },
+        {
+            "title": "DL case1b for EVM and Tx power",
+            "enabled": "false",
+            "test_type": "2",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "Rx-U (T/O/E/L)",
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "0",
+                ".//test-case": "0"
+            },
+            "sa_file_path": "D:/ORU_ATS/case1b_64QAM_40slots_20231121.screen",
+            "evm_spec": 1
+        },
+        {
+            "title": "DL case1b for EVM and Tx power 2nd stream",
+            "enabled": "false",
+            "test_type": "2",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "Rx-U (T/O/E/L)",
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "0",
+                ".//test-case": "0"
+            },
+            "sa_file_path": "D:/ORU_ATS/case1b_64QAM_40slots_20231121.screen",
+            "evm_spec": 1
+        },
+        {
+            "title": "DL case1b in VLAN for FIQH regression",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_wi_VLAN_PCP0.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "11",
+                ".//u-vlan-tag": "11",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1"
+            },
+            "sha": "e84b3dee8617810666887c314dfc528248d4734f"
+        },
+        {
+            "title": "DL case1b in VLAN for FIQH regression 2nd stream",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_wi_VLAN_PCP0.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "11",
+                ".//u-vlan-tag": "11",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1"
+            },
+            "sha": "e84b3dee8617810666887c314dfc528248d4734f"
+        },
+        {
+            "title": "DL case1b in VLAN for TIQH regression",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_wi_VLAN_PCP0.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "11",
+                ".//u-vlan-tag": "11",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3"
+            },
+            "sha": "32be3e732ac9036660f58d3be03d64c28042684c"
+        },
+        {
+            "title": "DL case1b in VLAN for TIQH regression 2nd stream",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_wi_VLAN_PCP0.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "11",
+                ".//u-vlan-tag": "11",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3"
+            },
+            "sha": "32be3e732ac9036660f58d3be03d64c28042684c"
+        },
+        {
+            "title": "DL case1b in VLAN for EVM and Tx power",
+            "enabled": "false",
+            "test_type": "2",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_wi_VLAN_PCP0.pcap",
+            "fw_ready_term": "Rx-U (T/O/E/L)",
+            "cufw_xml": {
+                ".//c-vlan-tag": "11",
+                ".//u-vlan-tag": "11",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "0",
+                ".//test-case": "0"
+            },
+            "sa_file_path": "D:/ORU_ATS/case1b_64QAM_40slots_20231121.screen",
+            "evm_spec": 1
+        },
+        {
+            "title": "DL case1b in VLAN for EVM and Tx power 2nd stream",
+            "enabled": "false",
+            "test_type": "2",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_2nd_stream_phaseoff_40slots_wi_VLAN_PCP0.pcap",
+            "fw_ready_term": "Rx-U (T/O/E/L)",
+            "cufw_xml": {
+                ".//c-vlan-tag": "11",
+                ".//u-vlan-tag": "11",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "0",
+                ".//test-case": "0"
+            },
+            "sa_file_path": "D:/ORU_ATS/case1b_64QAM_40slots_20231121.screen",
+            "evm_spec": 1
+        },
+        {
+            "title": "DL case2d in BF9 for FIQH regression",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots_CmprHdr_Modified.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1"
+            },
+            "sha": "0ea82ee51cf3c487b4fa13fc0f0fcca91483fcdb"
+        },
+        {
+            "title": "DL case2d in BF9 for FIQH regression 2nd stream",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots_CmprHdr_Modified.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1"
+            },
+            "sha": "0ea82ee51cf3c487b4fa13fc0f0fcca91483fcdb"
+        },
+        {
+            "title": "DL case2d in BF9 for TIQH regression",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots_CmprHdr_Modified.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3"
+            },
+            "sha": "f43fca1f237d74a552aa392296bb3b2e756520d9"
+        },
+        {
+            "title": "DL case2d in BF9 for TIQH regression 2nd stream",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots_CmprHdr_Modified.pcap",
+            "fw_ready_term": "enabled - DL_TIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "3"
+            },
+            "sha": "f43fca1f237d74a552aa392296bb3b2e756520d9"
+        },
+        {
+            "title": "DL case2d in BF9 for EVM and Tx power",
+            "enabled": "false",
+            "test_type": "2",
+            "due_scp": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_phaseoff_BF9bits_static_40slots_CmprHdr_Modified.pcap",
+            "fw_ready_term": "Rx-U (T/O/E/L)",
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "0",
+                ".//test-case": "0"
+            },
+            "sa_file_path": "D:/ORU_ATS/case1b_64QAM_40slots_20231121.screen",
+            "evm_spec": 1
+        },
+        {
+            "title": "DL case2d in BF9 for EVM and Tx power 2nd stream",
+            "enabled": "false",
+            "test_type": "2",
+            "due_scp": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case2d\\case2d_FR2_200M_60K_TM31_2nd_stream_phaseoff_BF9bits_static_40slots_CmprHdr_Modified.pcap",
+            "fw_ready_term": "Rx-U (T/O/E/L)",
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "1",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "0",
+                ".//test-case": "0"
+            },
+            "sa_file_path": "D:/ORU_ATS/case1b_64QAM_40slots_20231121.screen",
+            "evm_spec": 1
+        },
+        {
+            "title": "UL case1b for FIQH regression wi TIQH replay",
+            "enabled": "true",
+            "test_type": "1",
+            "fw_ready_term": "Test enabled - UL_FIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "05 00 00 00",
+                ".//test-buff-usage": "1",
+                ".//test-case": "7"
+            },
+            "sha": "9ef88a4f36f56b373116c372d077b66326381dab"
+        },
+        {
+            "title": "UL case1b for FIQH regression wi VLAN and TIQH replay",
+            "enabled": "true",
+            "test_type": "1",
+            "fw_ready_term": "Test enabled - UL_FIQH",
+            "dump_timeout": 120,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "11",
+                ".//u-vlan-tag": "11",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "05 00 00 00",
+                ".//test-buff-usage": "1",
+                ".//test-case": "7"
+            },
+            "sha": "9ef88a4f36f56b373116c372d077b66326381dab"
+        },
+        {
+            "title": "UL case1b to DUE wi TIQH replay",
+            "enabled": "true",
+            "test_type": "3",
+            "due_scp": "C:\\Users\\ATS\\caseU1b\\caseU1b_FR2_200M_60K_FRCA5-2_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\caseU1b\\caseU1b_FR2_200M_60K_FRCA5-2_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\caseU1b\\caseU1b_FR2_200M_60K_FRCA5-2_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "Total interrupt:",
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "1",
+                ".//test-case": "7"
+            },
+            "sha": "8f3304a89586e77da70195142b03c5991420d4ce"
+        },
+        {
+            "title": "UL case1b to DUE wi TIQH replay 2nd stream",
+            "enabled": "true",
+            "test_type": "3",
+            "due_scp": "C:\\Users\\ATS\\caseU1b\\caseU1b_FR2_200M_60K_FRCA5-2_2nd_stream_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\caseU1b\\caseU1b_FR2_200M_60K_FRCA5-2_2nd_stream_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\caseU1b\\caseU1b_FR2_200M_60K_FRCA5-2_2nd_stream_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "Total interrupt:",
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 01 00",
+                ".//test-buff-usage": "1",
+                ".//test-case": "7"
+            },
+            "sha": "8f3304a89586e77da70195142b03c5991420d4ce"
+        }
+    ]
+}

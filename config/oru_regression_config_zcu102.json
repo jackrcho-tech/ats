@@ -1,0 +1,72 @@
+{
+    "sw":{
+        "log_enabled": "false"
+    },
+    "oru": {
+        "power_switch": {
+            "ip": "192.168.17.17",
+            "user": "admin",
+            "password": "admin",
+            "target": "1"
+        },
+        "enviromnet_files_path": "/mnt/sd-mmcblk0p1/ats",
+        "system_setup_enabled": "false",
+        "mb_message_enabled": "false",
+        "xml_path": "/etc/ru-controller/",
+        "serial_port_name": "/dev/ttyUSB4",
+        "serial_port_baudrate": 115200,
+        "serial_port_read_timeout": 0,
+        "ssh_host": "192.168.17.32",
+        "ssh_user": "root",
+        "ssh_password": "analog",
+        "conf_xml": {
+            ".//hmc7044/enabled": "false",
+            ".//ad9988/enabled": "false",
+            ".//cufw/enabled": "true"
+        },
+        "fw_dump_finished_term": "Dump finish!",
+        "fw_terminated_term": "RU Controller is terminated !",
+        "general_cufw_xml":
+        {
+            ".//firmware/enabled": "true",
+            ".//eaxc-id-value": "1",
+            ".//board-version": "0",
+            ".//cmpr-dl-bit-length": "9",
+            ".//cmpr-ul-bit-length": "9",
+            ".//gps-en": "false",
+            ".//gps-clkout": "false",
+            ".//nco-freq-in-khz": "3800000",
+            ".//test-start-symb": "0",
+            ".//test-symb-num": "560",
+            ".//test-replace-file-path": "/mnt/sd-mmcblk0p1/ats/case1b_symb_0_1_2_3.bin",
+            ".//nco-gain-x-100": "30",
+            ".//adi-jesd-in-en": "true"
+        }
+    },
+    "due": {
+        "system_setup_enabled": "false",
+        "ru_mac": "00:11:22:33:44:56"
+    },
+    "testing_items": [
+        {
+            "title": "DL case1b for FIQH regression",
+            "enabled": "true",
+            "test_type": "1",
+            "due_scp": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots.scp",
+            "due_orstx": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.orstx",
+            "due_pcap": "C:\\Users\\ATS\\case1b\\case1b_FR2_200M_60K_TM31_phaseoff_40slots_org.pcap",
+            "fw_ready_term": "enabled - DL_FIQH",
+            "dump_timeout": 60,
+            "dump_retry": 2,
+            "cufw_xml": {
+                ".//c-vlan-tag": "0",
+                ".//u-vlan-tag": "0",
+                ".//cmpr-type": "0",
+                ".//bb-ctrl-word": "00 00 00 00",
+                ".//test-buff-usage": "2",
+                ".//test-case": "1"
+            },
+            "sha": "b770dc9439e584d6c4ece82fb654f9c04ed2075a"
+        }
+    ]
+}

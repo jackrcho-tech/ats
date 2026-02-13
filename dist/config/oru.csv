@@ -1,0 +1,10 @@
+oru_config,waveform,modulation PDSCH,tx_channel_nco_frequencies,tx_channel_nco_gain_scales,tx_channel_nco_phases,tx_main_nco_frequencies,tx_main_nco_phases,scale_dbfs
+oru_2.5G,waveform1msBoost15dB,256QAM,100000000,0.1,0,2400000000,0,0.0
+oru_2.55G,waveform1msBoost15dB,256QAM,100000000,0.1,0,2450000000,0,0.0
+oru_3G,waveform1msBoost15dB,256QAM,100000000,0.1,0,2900000000,0,0.0
+oru_3.5G,waveform1msBoost15dB,256QAM,100000000,0.1,0,3400000000,0,0.0
+oru_3.8G,waveform1msBoost15dB,256QAM,100000000,0.1,0,3700000000,0,0.0
+oru_4G,waveform1msBoost15dB,256QAM,100000000,0.1,0,3900000000,0,0.0
+oru_4.5G,waveform1msBoost15dB,256QAM,100000000,0.1,0,4400000000,0,0.0
+oru_5G,waveform1msBoost15dB,256QAM,100000000,0.1,0,4900000000,0,0.0
+oru_5.45G,waveform1msBoost15dB,256QAM,100000000,0.1,0,5350000000,0,0.0

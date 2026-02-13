@@ -1,0 +1,41 @@
+example:
+
+python -m PyInstaller --clean -F --add-binary C:\Users\User\Desktop\pluto\interface\ETH0416S.dll;. --add-data C:\Users\User\Desktop\pluto\gui\aethertek_icon.png;. --add-data C:\Users\User\Desktop\pluto\gui\aethertek.png;.  pluto_app_engineer.py
+
+python -m PyInstaller --clean -F --add-binary C:\Users\User\Desktop\aether5g\interface\ETH0416S.dll;. slide_app.py
+
+python -m PyInstaller --clean -F --add-binary F:\evan\pluto\interface\ETH0416S.dll;. --add-data F:\evan\pluto\gui\aethertek_icon.png;. --add-data F:\evan\pluto\gui\aethertek.png;.  F:\evan\pluto\pluto_pc.py
+
+python -m PyInstaller --clean -F --add-binary F:\evan\pluto\interface\ETH0416S.dll;. --add-data F:\evan\pluto\gui\aethertek_icon.png;. --add-data F:\evan\pluto\gui\aethertek.png;.  F:\evan\pluto\pluto_rf_test.py
+
+python -m PyInstaller --clean -F --add-binary C:\Users\User\Desktop\aether5g\interface\ETH0416S.dll;. slide_app.py
+
+
+
+
+python -m PyInstaller --clean -F --add-binary C:\Users\User\Desktop\ev\pluto\interface\ETH0416S.dll;. --add-data C:\Users\User\Desktop\ev\pluto\gui\aethertek_icon.png;. --add-data C:\Users\User\Desktop\ev\pluto\gui\Aethertek.png;. pluto_pc.py
+
+python -m PyInstaller --clean -F --add-binary C:\Users\User\Desktop\ev\pluto\interface\ETH0416S.dll;. --add-data C:\Users\User\Desktop\ev\pluto\gui\aethertek_icon.png;. --add-data C:\Users\User\Desktop\ev\pluto\gui\Aethertek.png;. pluto_rf_test.py
+
+
+
+cd C:\Users\neild\OneDrive\文件\1030_udc_performance\aether5g
+python -m PyInstaller --clean -F --add-data C:\Users\neild\OneDrive\文件\1030_udc_performance\aether5g\gui\aethertek_icon.png;. --add-data C:\Users\neild\OneDrive\文件\1030_udc_performance\aether5g\gui\Aethertek.png;. udc_performance_app.py
+
+python3 -m PyInstaller --clean -F --hidden-import=pyvisa_py ats_main_oru_regression.py
+
+====================
+PLUTO PC
+====================
+cd C:\Users\neild\OneDrive\文件\_build_platform
+
+python -m PyInstaller --clean -F --add-binary C:\Users\neild\OneDrive\文件\_build_platform\interface\ETH0416S.dll;. --add-data C:\Users\neild\OneDrive\文件\_build_platform\gui\aethertek_icon.png;. --add-data C:\Users\neild\OneDrive\文件\_build_platform\gui\Aethertek.png;. pluto_pc_app.py
+====================
+
+====================
+UDC performance
+====================
+cd C:\Users\neild\OneDrive\文件\_build_platform
+
+python -m PyInstaller --clean -F --add-data C:\Users\neild\OneDrive\文件\_build_platform\gui\aethertek_icon.png;. --add-data C:\Users\neild\OneDrive\文件\_build_platform\gui\Aethertek.png;. udc_performance_app.py
+====================

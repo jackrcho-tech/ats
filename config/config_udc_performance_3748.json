@@ -1,0 +1,22 @@
+{
+  "test_mode": {
+    "tx_400mhz": {
+      "sg_recall_file": "D:\\CATR\\FR2_400M_TM3.1a_120k.sgen", "sa_recall_file": "D:\\CATR\\400mhz.state", "lo": [35, 38, 45], "if": [3], "rf": [38, 41, 48], "sg_amp": -42
+    },
+    "tx_800mhz": {
+      "sg_recall_file": "D:\\CATR\\8cc_3.1a_100MHz.sgen", "sa_recall_file": "D:\\CATR\\8cc.state", "lo": [35], "if": [3], "rf": [38], "sg_amp": -40
+    },
+    "tx_800mhz_atten": {
+      "sg_recall_file": "D:\\CATR\\8cc_3.1a_100MHz.sgen", "sa_recall_file": "D:\\CATR\\8cc.state", "lo": [35], "if": [2.45], "rf": [37.45], "atten": [6], "sg_amp": -40
+    },
+    "rx_400mhz": {
+      "sg_recall_file": "D:\\CATR\\FR2_400M_TM3.1a_120k.sgen", "sa_recall_file": "D:\\CATR\\400mhz.state", "lo": [35, 38], "if": [3], "rf": [38, 41], "sg_amp": -25
+    },
+    "rx_800mhz": {
+      "sg_recall_file": "D:\\CATR\\8cc_3.1a_100MHz.sgen", "sa_recall_file": "D:\\CATR\\8cc.state", "lo": [35, 38], "if": [3], "rf": [38, 41], "sg_amp": -25
+    },
+    "loopback_800mhz": {
+      "sg_recall_file": "D:\\CATR\\8cc_3.1a_100MHz.sgen", "sa_recall_file": "D:\\CATR\\8cc.state", "lo": [34.5], "if": [3], "rf": [37.5], "sg_amp": -40
+    }
+  }
+}

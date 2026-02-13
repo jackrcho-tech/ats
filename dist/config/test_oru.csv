@@ -1,0 +1,16 @@
+test_config,oru_config,sa_config,5gnr_config
+EVM_3G,oru_3G,sa_3G,EVM
+CHP_3G,oru_3G,sa_3G,CHP
+OBW_3G,oru_3G,sa_3G,OBW
+SEM_3G,oru_3G,sa_3G,SEM
+ACP_3G,oru_3G,sa_3G,ACP
+EVM_3.5G,oru_3.5G,sa_3.5G,EVM
+CHP_3.5G,oru_3.5G,sa_3.5G,CHP
+OBW_3.5G,oru_3.5G,sa_3.5G,OBW
+SEM_3.5G,oru_3.5G,sa_3.5G,SEM
+ACP_3.5G,oru_3.5G,sa_3.5G,ACP
+EVM_3.8G,oru_3.8G,sa_3.8G,EVM
+CHP_3.8G,oru_3.8G,sa_3.8G,CHP
+OBW_3.8G,oru_3.8G,sa_3.8G,OBW
+SEM_3.8G,oru_3.8G,sa_3.8G,SEM
+ACP_3.8G,oru_3.8G,sa_3.8G,ACP

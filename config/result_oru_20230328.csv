@@ -1,0 +1,25 @@
+test_item,TS 38.141-1,high_limit,low_limit,Unit
+EVM_3G: EVM (RMS),6.5,1,1,%
+EVM_3G: Frequency Error (RMS),6.5.2,30,30,%
+CHP_3G: Channel Power,6.2,-10,-12,dBm
+OBW_3G: Occupied Bandwidth,6.6.2,-10,-12,MHz
+SEM_3G: absolute peak power negative offset A,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line negative offset A,6.6.4.5.5,-70,-80,dBm
+SEM_3G: absolute peak power positive offset A,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line positive offset A,6.6.4.5.5,-70,-80,dBm
+SEM_3G: absolute peak power negative offset B,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line negative offset B,6.6.4.5.5,-70,-80,dBm
+SEM_3G: absolute peak power positive offset B,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line positive offset B,6.6.4.5.5,-70,-80,dBm
+SEM_3G: absolute peak power negative offset C,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line negative offset C,6.6.4.5.5,-70,-80,dBm
+SEM_3G: absolute peak power positive offset C,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line positive offset C,6.6.4.5.5,-70,-80,dBm
+SEM_3G: absolute peak power negative offset D,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line negative offset D,6.6.4.5.5,-70,-80,dBm
+SEM_3G: absolute peak power positive offset D,6.6.4.5.5,-70,-80,dBm
+SEM_3G: minimum margin from limit line positive offset D,6.6.4.5.5,-70,-80,dBm
+ACP_3G: Lower ACP A,6.6.3,-30,-40,dB
+ACP_3G: Upper ACP A,6.6.3,-30,-40,dBc
+ACP_3G: Lower ACP B,6.6.3,-30,-40,dBc
+ACP_3G: Upper ACP B,6.6.3,-30,-40,dBc
