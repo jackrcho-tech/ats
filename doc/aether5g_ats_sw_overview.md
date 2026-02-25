@@ -95,7 +95,15 @@ Step 3. make sure indicators of “Rest Service”, “PTP” and “Link” are
 #### 4.1.2 build server (192.168.17.18)
 Step 1. (optional) edit configurations by cases. (refer to 4.4 for details)
 Step 2: launch ORU regression application for SCS120.
-#### 4.1.2 
+#### 4.1.3
+Run ORU regression program (SCS60):
+```bash
+python ~/aether5g/ats_main_oru_regression.py
+```
+Run ORU regression program (SCS120):
+```bash
+python ~/aether5g/ats_main_oru_regression_scs120.py
+```
 ### 4.2 Check Results
 #### logs
 Sequence log records details, step by step actions, for development and debug;
